@@ -1,0 +1,17 @@
+@keyframes floatGlow {
+    from { transform: translateY(-20px); }
+    to { transform: translateY(20px); }
+}
+
+.background-glow {
+    animation: floatGlow 6s infinite alternate ease-in-out;
+}
+
+.display.flash {
+    animation: flash 0.25s ease;
+}
+
+@keyframes flash {
+    0% { background: #00c896; }
+    100% { background: rgba(0,0,0,0.4); }
+}
